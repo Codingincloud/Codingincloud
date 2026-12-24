@@ -1,21 +1,15 @@
-# Prashant Ghimire
+<img src="himalaya.svg" width="100%" alt="Prashant Ghimire. An animated sunrise over the Himalaya, seen from Nagarkot near Kathmandu.">
 
-I'm a computer engineering student in Kathmandu, Nepal. I work with networks, Linux, security and web development. I'm open to internships and jobs, in Kathmandu or remote.
+I'm in the eighth semester of computer engineering in Kathmandu. Most of my work is in networks, Linux, security and web development. I'm looking for an internship or a job, here or remote.
 
-## Projects
+[**device-enrollment-api**](https://github.com/Codingincloud/device-enrollment-api) signs up Linux machines, runs a security check on each one and reports what it found. It is a FastAPI service with a Bash agent.
 
-**[device-enrollment-api](https://github.com/Codingincloud/device-enrollment-api)** · Python, FastAPI, Bash
-A service that enrols Linux machines, collects a security check from each one, and reports what it found.
+[**BDIMS**](https://github.com/Codingincloud/BDIMS) is a system for blood centres in Nepal, to keep track of donors, bookings and blood stock. I built it with Django.
 
-**[BDIMS](https://github.com/Codingincloud/BDIMS)** · Python, Django
-A blood donation system for Nepal: donors, donation bookings, blood stock and emergency requests.
+[**NutriAI**](https://github.com/Codingincloud/nutriai) counts calories in Nepali food and suggests what to eat. It was a team project, and I worked on the frontend and the API.
 
-**[NutriAI](https://github.com/Codingincloud/nutriai)** · Python, Django, React, XGBoost
-A calorie tracker and food recommender built around Nepali food. A team project; I worked on the frontend and the API.
+At my VortexTech internship I [tested a deliberately broken web shop](https://github.com/Codingincloud/vortextech-cybersec-week3) for security holes, wrote a [password checker](https://github.com/Codingincloud/vortextech-cybersec-week2) and planned [what a company should do after a phishing attack](https://github.com/Codingincloud/vortextech-cybersec-week4).
 
-**VortexTech cyber security internship** · four weeks of work
-[OWASP Top 10 research](https://github.com/Codingincloud/vortextech-cybersec-week1) · [password checker and Nmap scan](https://github.com/Codingincloud/vortextech-cybersec-week2) · [Juice Shop security audit](https://github.com/Codingincloud/vortextech-cybersec-week3) · [incident response plan](https://github.com/Codingincloud/vortextech-cybersec-week4)
+You can write to me at ghimireprashant2005@gmail.com.
 
-## Contact
-
-[ghimireprashant2005@gmail.com](mailto:ghimireprashant2005@gmail.com)
+<sub>The picture is the real skyline from Nagarkot, worked out from <a href="https://mapterhorn.com/attribution/">Mapterhorn</a> elevation data and stretched three times taller.</sub>
