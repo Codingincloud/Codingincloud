@@ -2,8 +2,6 @@
 
 I'm a computer engineering student in Kathmandu, Nepal. I work with networks, Linux, security and web development. I'm open to internships and jobs, in Kathmandu or remote.
 
-My website is **[prashant-ghimire.com.np](https://prashant-ghimire.com.np/)**: a live 3D Earth with satellites, undersea cables, earthquakes and weather, and a scroll down to the planet's core. My CV is there too.
-
 ## Projects
 
 **[device-enrollment-api](https://github.com/Codingincloud/device-enrollment-api)** · Python, FastAPI, Bash
