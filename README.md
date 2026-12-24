@@ -1,4 +1,4 @@
-<img src="himalaya.svg" width="100%" alt="Prashant Ghimire. An animated sunrise over the Himalaya, seen from Nagarkot near Kathmandu.">
+# Prashant Ghimire
 
 I'm in the eighth semester of computer engineering in Kathmandu. Most of my work is in networks, Linux, security and web development. I'm looking for an internship or a job, here or remote.
 
@@ -11,5 +11,3 @@ I'm in the eighth semester of computer engineering in Kathmandu. Most of my work
 At my VortexTech internship I [tested a deliberately broken web shop](https://github.com/Codingincloud/vortextech-cybersec-week3) for security holes, wrote a [password checker](https://github.com/Codingincloud/vortextech-cybersec-week2) and planned [what a company should do after a phishing attack](https://github.com/Codingincloud/vortextech-cybersec-week4).
 
 You can write to me at ghimireprashant2005@gmail.com.
-
-<sub>The picture is the real skyline from Nagarkot, worked out from <a href="https://mapterhorn.com/attribution/">Mapterhorn</a> elevation data and stretched three times taller.</sub>
